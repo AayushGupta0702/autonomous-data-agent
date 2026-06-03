@@ -1,0 +1,21 @@
+transaction_id,date,product,category,units,price,revenue,region
+1,2025-01-05,Wireless Mouse,Electronics,5,25.0,125.0,East
+2,2025-01-07,Mechanical Keyboard,Electronics,2,90.0,180.0,East
+3,2025-01-10,Leather Journal,Office Supplies,10,15.0,150.0,West
+4,2025-01-12,Ergonomic Chair,Furniture,1,350.0,350.0,North
+5,2025-01-15,Wireless Mouse,Electronics,3,25.0,75.0,West
+6,2025-02-02,Mechanical Keyboard,Electronics,4,90.0,360.0,South
+7,2025-02-05,Standing Desk,Furniture,1,450.0,450.0,East
+8,2025-02-10,Leather Journal,Office Supplies,5,15.0,75.0,North
+9,2025-02-14,Noise Cancelling Headphones,Electronics,2,200.0,400.0,South
+10,2025-03-01,Wireless Mouse,Electronics,8,25.0,200.0,North
+11,2025-03-05,Ergonomic Chair,Furniture,2,350.0,700.0,East
+12,2025-03-12,Noise Cancelling Headphones,Electronics,1,200.0,200.0,West
+13,2025-03-20,Leather Journal,Office Supplies,12,15.0,180.0,South
+14,2025-04-02,Mechanical Keyboard,Electronics,3,90.0,270.0,West
+15,2025-04-10,Standing Desk,Furniture,2,450.0,900.0,North
+16,2025-04-18,Ergonomic Chair,Furniture,1,350.0,350.0,South
+17,2025-05-01,Wireless Mouse,Electronics,4,25.0,100.0,South
+18,2025-05-12,Noise Cancelling Headphones,Electronics,3,200.0,600.0,East
+19,2025-05-19,Leather Journal,Office Supplies,6,15.0,90.0,East
+20,2025-05-25,Mechanical Keyboard,Electronics,1,90.0,90.0,North

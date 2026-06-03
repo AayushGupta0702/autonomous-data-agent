@@ -1,0 +1,21 @@
+# Python/FastAPI backend exclusions
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/app_data.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Next.js frontend exclusions
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# System/IDE exclusions
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.pyc
